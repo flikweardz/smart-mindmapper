@@ -1,0 +1,25 @@
+{
+  "name": "smart-mindmapper",
+  "version": "1.0.0",
+  "description": "A full-stack web application for creating mind maps with support for Arabic, French, and hybrid documents",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "start": "cd backend && npm start"
+  },
+  "keywords": [
+    "mind-map",
+    "arabic",
+    "french",
+    "bilingual",
+    "translation",
+    "ocr",
+    "pdf"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
